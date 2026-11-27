@@ -9,7 +9,7 @@ summary: "A quick introduction to the Flutter widgets framework, and how Flutter
 
 ## Introduction
 
-Flutter widgets were inspired by [React](http://facebook.github.io/react/), and turned into the reactive framework everyone uses today. The core idea is that all UI is created with widgets. Every widget provides its current configuration and state. When a widget changes, the system computes the smallest change in the render tree behind that widget from the previous state to the current one, and rebuilds accordingly. So in Flutter, all UI is built by composing widgets. **[See all the widgets](https://flutter.io/widgets/)**
+Flutter widgets were inspired by [React](https://react.dev/), and turned into the reactive framework everyone uses today. The core idea is that all UI is created with widgets. Every widget provides its current configuration and state. When a widget changes, the system computes the smallest change in the render tree behind that widget from the previous state to the current one, and rebuilds accordingly. So in Flutter, all UI is built by composing widgets. **[See all the widgets](https://flutter.io/widgets/)**
 
 ## A Hello World
 Copy the code below into `lib/main.dart` in a new project and run it to see the result. **(If you have not created a project yet, follow [the steps here](/en/posts/how-to-setup-development-environment/) to create one)**

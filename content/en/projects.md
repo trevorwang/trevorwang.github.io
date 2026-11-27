@@ -29,7 +29,7 @@ abstract class UserApi {
 
 - pub.dev: <https://pub.dev/packages/retrofit>
 - GitHub: <https://github.com/trevorwang/retrofit.dart>
-- API docs: <https://hitrevor.com/retrofit.dart/>
+- API docs: <https://pub.dev/documentation/retrofit/latest/>
 
 ## openai_dart
 

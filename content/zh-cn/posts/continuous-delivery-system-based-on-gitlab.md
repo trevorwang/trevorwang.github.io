@@ -7,7 +7,7 @@ tags: ["旧文"]
 summary: "How to setup a Continuous delivery system"
 ---
 
-## [Setup Gitlab](https://docs.gitlab.com/omnibus/docker/README.html)
+## [Setup Gitlab](https://docs.gitlab.com/install/docker/)
 **Run the following command to install gitlab on your machine.**
 
 ```shell

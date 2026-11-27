@@ -171,9 +171,9 @@ What I want to try next is `--dump-config-schema`, generating a cheat sheet of a
 What are you going to hang on DeepSeek Harness? A new tool for the model, or a card in the sidebar like the batch of community plugins? Tell me in the comments. Maybe the next post is about yours.
 
 References:
-- Packaging and installing plugins (official): https://github.com/deepseek-ai/deepseek-harness/blob/main/docs/user/develop/basic/publish.zh.md
-- Persisting plugin config through prompts (creation mode): https://github.com/deepseek-ai/deepseek-harness/blob/main/docs/user/develop/practice/dynamic-cordis.zh.md
-- Plugin Manager package reference: https://github.com/deepseek-ai/deepseek-harness/blob/main/packages/boot/plugin-manager/README.zh.md
+- Packaging and installing plugins (official): https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/develop/basic/publish.zh.md
+- Persisting plugin config through prompts (creation mode): https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/develop/practice/dynamic-cordis.zh.md
+- Plugin Manager package reference: https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/boot/plugin-manager/README.zh.md
 - DeepSeek Harness v0.2.0-rc.1: https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.0-rc.1
 
 Verification boundary: the three-file install, the `--dump-config` layer output, the startup log, both failure behaviors, the size of the `--dump-config-schema` output, and the parameters and description of `plugin_manager` were all checked on 0.2.0-rc.1 locally (installed under an isolated prefix and isolated `DSH_HOME`, with the running instance untouched); the 0.1.6-alpha.2 comparison data also comes from local runs. The path where creation mode has the agent install a plugin was not actually run, because this machine has no usable model key; that section is based on the official docs and the in-app guide text.

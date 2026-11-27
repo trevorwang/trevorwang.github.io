@@ -210,9 +210,9 @@ My first successful run took about twenty minutes, half of it on one path.
 What do you want to hang off dsh? A tool for the model, or a card in the sidebar like crypto-ticker? Tell me in the comments — maybe the next post is that.
 
 References:
-- dsh plugin development tutorial (packaging and installing): https://github.com/deepseek-ai/deepseek-harness/blob/main/docs/user/develop/basic/publish.zh.md
-- Writing a tool plugin from scratch: https://github.com/deepseek-ai/deepseek-harness/blob/main/docs/user/develop/basic/tool.zh.md
-- Cordis tutorial chapter one: https://github.com/deepseek-ai/deepseek-harness/blob/main/docs/cordis-tutorial/01-first-plugin.zh.md
+- dsh plugin development tutorial (packaging and installing): https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/develop/basic/publish.zh.md
+- Writing a tool plugin from scratch: https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/develop/basic/tool.zh.md
+- Cordis tutorial chapter one: https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/cordis-tutorial/01-first-plugin.zh.md
 - Plugin registry awesome-dsh-plugin: https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
 - dsh v0.2.0-rc.1: https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.0-rc.1
 

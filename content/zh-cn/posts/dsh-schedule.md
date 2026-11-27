@@ -137,7 +137,7 @@ reminder_prompt_json: <...>
 
 ## 链接
 
-- 用户指南（定时提醒）：https://deepseek-harness.github.io/deepseek-harness/user/guide/schedule
+- 用户指南（定时提醒）：https://deepseek-harness.github.io/deepseek-harness/guide/schedule
 - 包说明：https://github.com/deepseek-ai/deepseek-harness/tree/master/packages/schedule
-- 示例 overlay：https://github.com/deepseek-ai/deepseek-harness/blob/master/apps/cli/config/examples/schedule/cordis.yml
+- 示例 overlay：https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/subsystems/schedule.zh.md
 - 仓库：https://github.com/deepseek-ai/deepseek-harness

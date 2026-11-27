@@ -9,10 +9,10 @@ summary: "简单介绍Flutter widgets framework，了解 Flutter 如何通过组
 
 ## 介绍
 
-Flutter widgets 是从 [React](http://facebook.github.io/react/) 得到启发，从而产生的一套现在流行的响应式框架。其主要思想就是所有的 UI 使用 widgets 来创建。所有的 widgets 会给出当前的配置和状态。当一个 widget 有变化时，系统会计算出来所有的这个 widget背后的渲染树从前一个状态到当前状态的最小变化，从而重新构建自己。所以在 Flutter 中所有的 UI 都是通过各种 widgets 的组合来实现的。**[查看所有的 widgets](https://flutter.io/widgets/)**
+Flutter widgets 是从 [React](https://react.dev/) 得到启发，从而产生的一套现在流行的响应式框架。其主要思想就是所有的 UI 使用 widgets 来创建。所有的 widgets 会给出当前的配置和状态。当一个 widget 有变化时，系统会计算出来所有的这个 widget背后的渲染树从前一个状态到当前状态的最小变化，从而重新构建自己。所以在 Flutter 中所有的 UI 都是通过各种 widgets 的组合来实现的。**[查看所有的 widgets](https://flutter.io/widgets/)**
 
 ## 来一个 Hello World
-将如下代码 copy 到你新建项目中的 `lib/main.dart`，运行一下将会看到一下效果。**(如果你还没有新建过项目，请按照[这里的步骤](/2018/06/03/how-to-setup-development-environment.html)新建一个项目)**
+将如下代码 copy 到你新建项目中的 `lib/main.dart`，运行一下将会看到一下效果。**(如果你还没有新建过项目，请按照[这里的步骤](/posts/how-to-setup-development-environment/)新建一个项目)**
 
 ```dart
 import 'package:flutter/material.dart';

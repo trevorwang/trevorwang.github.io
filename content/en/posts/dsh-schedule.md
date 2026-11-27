@@ -137,7 +137,7 @@ You have a key on your side, so one command closes that last gap.
 
 ## Links
 
-- User guide (scheduled reminders): https://deepseek-harness.github.io/deepseek-harness/user/guide/schedule
+- User guide (scheduled reminders): https://deepseek-harness.github.io/deepseek-harness/guide/schedule
 - Package docs: https://github.com/deepseek-ai/deepseek-harness/tree/master/packages/schedule
-- Example overlay: https://github.com/deepseek-ai/deepseek-harness/blob/master/apps/cli/config/examples/schedule/cordis.yml
+- Example overlay: https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/subsystems/schedule.zh.md
 - Repo: https://github.com/deepseek-ai/deepseek-harness

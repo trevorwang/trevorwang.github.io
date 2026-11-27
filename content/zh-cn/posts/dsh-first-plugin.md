@@ -210,9 +210,9 @@ dsh plugin --profile web add https://codeload.github.com/<owner>/<repo>/tar.gz/r
 你打算给 dsh 挂什么？是给模型加个工具，还是像 crypto-ticker 那样往侧边栏塞一张卡片？评论区聊聊你的想法，也许下一篇就写它。
 
 参考资料：
-- dsh 插件开发教程（打包与安装）：https://github.com/deepseek-ai/deepseek-harness/blob/main/docs/user/develop/basic/publish.zh.md
-- 从零写一个工具插件：https://github.com/deepseek-ai/deepseek-harness/blob/main/docs/user/develop/basic/tool.zh.md
-- Cordis 教程第一章：https://github.com/deepseek-ai/deepseek-harness/blob/main/docs/cordis-tutorial/01-first-plugin.zh.md
+- dsh 插件开发教程（打包与安装）：https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/develop/basic/publish.zh.md
+- 从零写一个工具插件：https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/develop/basic/tool.zh.md
+- Cordis 教程第一章：https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/cordis-tutorial/01-first-plugin.zh.md
 - 插件注册表 awesome-dsh-plugin：https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
 - dsh v0.2.0-rc.1：https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.0-rc.1
 

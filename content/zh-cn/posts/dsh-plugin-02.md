@@ -171,9 +171,9 @@ hello (dsh-hello-plugin): Error: apply exploded
 你打算给 DeepSeek Harness 挂什么？给模型加个工具，还是像社区里那批插件一样往侧边栏塞张卡片？评论区聊聊，也许下一篇就写它。
 
 参考资料：
-- 打包与安装插件（官方）：https://github.com/deepseek-ai/deepseek-harness/blob/main/docs/user/develop/basic/publish.zh.md
-- 通过提示词配置持久化插件（创造模式）：https://github.com/deepseek-ai/deepseek-harness/blob/main/docs/user/develop/practice/dynamic-cordis.zh.md
-- Plugin Manager 包参考：https://github.com/deepseek-ai/deepseek-harness/blob/main/packages/boot/plugin-manager/README.zh.md
+- 打包与安装插件（官方）：https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/develop/basic/publish.zh.md
+- 通过提示词配置持久化插件（创造模式）：https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/develop/practice/dynamic-cordis.zh.md
+- Plugin Manager 包参考：https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/boot/plugin-manager/README.zh.md
 - DeepSeek Harness v0.2.0-rc.1：https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.0-rc.1
 
 验证边界：三件套的安装、`--dump-config` 层输出、启动日志、两个失败行为、`--dump-config-schema` 的输出规模，以及 `plugin_manager` 的参数与描述，都在本机 0.2.0-rc.1 上核对过（装在隔离 prefix 与隔离 `DSH_HOME`，没动正在运行的实例）；0.1.6-alpha.2 的对照数据也来自本机实测。创造模式里让 agent 装插件这条路径没有真跑，因为本机没有可用的模型 key，那段依据的是官方文档与应用内指引原文。
