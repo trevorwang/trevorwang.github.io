@@ -1,13 +1,13 @@
 ---
-title: "One Hello World on iOS: 7.88 MB with Compose, 8.1 KB with SwiftUI"
+title: "Hello World as an iOS app: Compose 7.88 MB, SwiftUI 8.1 KB"
 date: 2026-11-23T18:50:00+08:00
 draft: false
 categories: ["WeChat"]
-tags: ['Kotlin', 'Compose Multiplatform', 'iOS', 'KMP']
-summary: "Three projects, one line of Hello World: SwiftUI lands at 8.1 KB, plain Kotlin at 254 KB, Compose Multiplatform at 7.88 MB. The middle number is the interesting one — the Kotlin runtime costs 245 KB, and the other 7.6 MB is Compose's render stack."
+tags: ["Kotlin", "Compose Multiplatform", "iOS", "KMP"]
+summary: "Three projects, one line of Hello World: SwiftUI lands at 8.1 KB, plain Kotlin at 254 KB, Compose Multiplatform at 7.88 MB. The middle number splits the cost — the Kotlin runtime is only 245 KB, and the other 7.6 MB is all Compose's render stack."
 cover:
     image: "/images/kmp-ios-hello-size/cover.png"
-    alt: "One Hello World on iOS: 7.88 MB with Compose, 8.1 KB with SwiftUI"
+    alt: "Hello World as an iOS app: Compose 7.88 MB, SwiftUI 8.1 KB"
     relative: false
 ---
 
@@ -138,7 +138,7 @@ Third, compiling is not running. Compose 1.13 added a launch-time plist check: w
 
 Fourth, the plain Kotlin and Compose builds can't live in one Gradle build. Two Kotlin plugin classloaders collide with `SwiftPMLockTaskAggregationBuildService cannot be cast`. Splitting them into separate builds fixes it.
 
-The projects live in `~/wechat/labs/kmp-size-compare`; three builds and two hand-written Xcode shells, and two commands reproduce every number above:
+Three builds (SwiftUI, pure Kotlin, Compose) and two hand-written Xcode shells; two commands reproduce every number above:
 
 ```bash
 gradle :shared:linkReleaseFrameworkIosArm64
