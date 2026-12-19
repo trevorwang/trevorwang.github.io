@@ -3,7 +3,7 @@ title: "Hello World 打成 iOS 包：Compose 7.88 MB，SwiftUI 8.1 KB"
 date: 2026-11-23T18:50:00+08:00
 draft: false
 categories: ["公众号"]
-tags: ['Kotlin', 'Compose Multiplatform', 'iOS', 'KMP']
+tags: ["Kotlin", "Compose Multiplatform", "iOS", "KMP"]
 summary: "三套工程跑同一行 Hello World：SwiftUI 8.1 KB、纯 Kotlin 254 KB、Compose 7.88 MB。中间那 254 KB 把成本拆开了——Kotlin 运行时只花 245 KB，剩下 7.6 MB 全是 Compose 的渲染栈。"
 cover:
     image: "/images/kmp-ios-hello-size/cover.png"
@@ -140,7 +140,7 @@ SwiftUI 的 `Text` 背后是系统里的 UIKit、CoreText、CoreAnimation，这�
 
 四是纯 Kotlin 那套不能和 Compose 那套放同一个 Gradle 构建——两个 Kotlin 插件 classloader 会打架，报 `SwiftPMLockTaskAggregationBuildService cannot be cast`。拆成独立构建就没事了。
 
-工程留在 `~/wechat/labs/kmp-size-compare`，三套工程和两个手写的 Xcode 壳都在，两条命令就能复现上面所有数字：
+三套工程（SwiftUI、纯 Kotlin、Compose）和两个手写的 Xcode 壳，两条命令就能复现上面所有数字：
 
 ```bash
 gradle :shared:linkReleaseFrameworkIosArm64
