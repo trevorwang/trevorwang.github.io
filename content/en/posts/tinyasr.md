@@ -27,13 +27,13 @@ The CLI exposes `transcribe` and `stream`. The latter reads 16 kHz mono PCM from
 
 ![Hands-on comparison of TinyASR zh against whisper large-v3-turbo on four real voice notes and one concatenated long clip](/images/tinyasr/fig1.png)
 
-I used six voice notes cached from Feishu as the sample set. The clearest one is a 3.2-second clip: whisper large-v3-turbo spends 2.77 seconds and returns “finish the video for me, okay.”; TinyASR zh spends 0.29 seconds and returns “ah, make the complete video for me.”
+The sample is eight voice notes cached from Feishu plus one 107-second concatenated clip. The clearest one is a 3.2-second clip: whisper large-v3-turbo spends 2.77 seconds and returns “finish the video for me, okay.”; TinyASR zh spends 0.29 seconds and returns “ah, make the complete video for me.”
 
 Both are wrong, and wrong in different places. The 10.8-second clip is half right on each side: whisper writes a personal name as “Zhang Xingge”, TinyASR writes it as “jiaotang ge” (church brother), and neither catches the name the speaker actually used.
 
-What stopped me were two short utterances, around four seconds each. On one, whisper hears “so dangerous” while TinyASR hears “keep that one”. On the other, whisper's “try chapter two instead” becomes “20 percent is all that one” in TinyASR.
+What stopped me were three short utterances, around four seconds each. On one, whisper hears “so dangerous” while TinyASR hears “keep that one”. On the second, whisper's “try chapter two instead” becomes “20 percent is all that one” in TinyASR. On the third, “sync it to the knowledge base and the blog” turns into “rebroadcast it” in whisper and “cheese country” in TinyASR.
 
-That last one is a whole sentence gone. TinyASR emits nothing until 1.44 seconds in, misses the first 1.4 seconds entirely, and the meaning flips. Give the same file to whisper and it is correct within three seconds.
+The second is a whole sentence gone. TinyASR emits nothing until 1.44 seconds in, misses the first 1.4 seconds entirely, and the meaning flips. Give the same file to whisper and it is correct within three seconds. The third one breaks both ways, one error each, so neither side comes out clean.
 
 Long audio is the opposite story. On a 107-second concatenated clip whisper takes 7.11 seconds and TinyASR 3.76 seconds (6.41 single-threaded), and both transcripts hold up.
 
@@ -61,7 +61,7 @@ The README states it plainly: the library and the model files are GPL-3.0-or-lat
 
 ![TinyASR fit check: good for offline drafts, long audio and multilingual clips; poorly suited to short commands, noun-dense Chinese and closed-source shipping](/images/tinyasr/fig4.png)
 
-As a local draft engine it works: 0.3-second latency, 36 MB of model that fits anywhere, a 107-second clip in under four seconds. On a 6.9-second English clip generated with macOS `say`, it matched word for word.
+As a local draft engine it works: 0.3-second latency, 36 MB of model that fits anywhere, a 107-second clip in under four seconds. On a 6.9-second English clip generated with macOS `say`, it matched word for word. On a seven-second Chinese note, whisper turned “sync” into “rebroadcast” while TinyASR got that clip exactly right, punctuation and English capitalisation included.
 
 As a replacement for a voice-command chain it does not work. Commands are a few seconds long, information-dense, and one wrong character bends the whole sentence, which is exactly where the model is least stable.
 
